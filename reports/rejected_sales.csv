@@ -1,8 +1,0 @@
-order_id,order_date,customer_id,product_id,quantity,unit_price,discount,store_id,rejection_reason
-O00005,2026-05-05,C044,P021,three,99,1.98,S050,Invalid quantity
-O00012,2026-12-12,C006,P999,1,1999,39.98,S004,Invalid product ID
-O00020,31-02-2026,C010,P024,2,5999,0.0,S049,Invalid order date
-O00028,2026-04-01,C026,P043,-2,1499,449.7,S042,Invalid quantity; Discount exceeds gross amount
-O00036,2026-12-09,C007,P043,3,1499,999999.0,S028,Discount exceeds gross amount
-O00043,2026-07-16,C999,P049,2,1999,399.8,S016,Invalid customer ID
-O00001,2026-03-24,C039,P005,2,1999,399.8,S044,Duplicate order ID

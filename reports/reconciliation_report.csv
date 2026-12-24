@@ -1,2 +1,0 @@
-run_id,source_count,valid_count,rejected_count,loaded_count,duplicate_count,status
-2,100,93,7,93,0,success
