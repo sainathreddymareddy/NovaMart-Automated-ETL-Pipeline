@@ -1,0 +1,29 @@
+
+{
+    "project_name": "NovaMart ETL Pipeline",
+
+    "database": {
+        "host": "localhost",
+        "user": "root",
+        "database": "NovaMart_ETL_DB"
+    },
+
+    "files": {
+        "sales": "data/sales_orders.csv",
+        "customers": "data/customers.csv",
+        "products": "data/products.csv",
+        "stores": "data/stores.csv"
+    },
+
+    "reports": {
+        "valid_sales": "reports/valid_sales.csv",
+        "rejected_sales": "reports/rejected_sales.csv",
+        "transformed_sales": "reports/transformed_sales.csv"
+    },
+
+    "settings": {
+        "batch_size": 10,
+        "allow_duplicates": false,
+        "enable_validation": true
+    }
+}

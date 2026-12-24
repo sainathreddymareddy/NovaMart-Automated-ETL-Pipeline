@@ -1,0 +1,5 @@
+dataset,row_count,column_count,null_count,duplicate_count
+Sales Orders,100,8,0,0
+Customers,60,5,0,0
+Products,50,5,0,0
+Stores,50,4,0,0
