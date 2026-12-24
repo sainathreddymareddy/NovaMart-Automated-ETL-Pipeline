@@ -1,0 +1,51 @@
+product_id,product_name,category,standard_price,active_flag
+P001,Laptop,Electronics,499,Y
+P002,Smartphone,Furniture,99,Y
+P003,Wireless Headphones,Stationery,2499,Y
+P004,Office Chair,Home & Kitchen,1999,Y
+P005,Study Desk,Accessories,1999,Y
+P006,Notebook Pack,Appliances,799,Y
+P007,Ball Pen Set,Sports,499,Y
+P008,Steel Water Bottle,Books,299,Y
+P009,Coffee Maker,Electronics,18999,Y
+P010,Laptop Backpack,Furniture,149,Y
+P011,LED Monitor,Stationery,99,Y
+P012,Keyboard,Home & Kitchen,299,Y
+P013,Wireless Mouse,Accessories,1499,Y
+P014,Bookshelf,Appliances,1999,Y
+P015,Desk Lamp,Sports,99,N
+P016,Tablet,Books,1499,Y
+P017,Laser Printer,Electronics,18999,Y
+P018,File Folder Set,Furniture,1999,Y
+P019,Travel Mug,Stationery,24999,Y
+P020,Leather Wallet,Home & Kitchen,2499,Y
+P021,Bluetooth Speaker,Accessories,99,Y
+P022,Power Bank,Appliances,999,Y
+P023,USB-C Cable,Sports,18999,Y
+P024,Webcam,Books,5999,Y
+P025,Ergonomic Footrest,Electronics,2499,Y
+P026,Dining Table,Furniture,799,Y
+P027,Bedsheet Set,Stationery,1499,Y
+P028,Cookware Set,Home & Kitchen,5999,Y
+P029,Electric Kettle,Accessories,499,Y
+P030,Air Fryer,Appliances,299,Y
+P031,Yoga Mat,Sports,12999,Y
+P032,Dumbbell Set,Books,499,Y
+P033,Running Shoes,Electronics,8999,Y
+P034,Cricket Bat,Furniture,8999,N
+P035,Football,Stationery,2499,Y
+P036,Novel Collection,Home & Kitchen,149,Y
+P037,Exam Guide,Accessories,24999,Y
+P038,Drawing Kit,Appliances,499,Y
+P039,Smart Watch,Sports,12999,Y
+P040,Fitness Band,Books,299,Y
+P041,Router,Electronics,3999,Y
+P042,External SSD,Furniture,8999,Y
+P043,Portable Projector,Stationery,1499,Y
+P044,Sofa,Home & Kitchen,299,Y
+P045,Floor Lamp,Accessories,149,Y
+P046,Curtains,Appliances,1999,Y
+P047,Lunch Box,Sports,3999,N
+P048,Mixer Grinder,Books,299,Y
+P049,Toaster,Electronics,1999,Y
+P050,Office Organizer,Furniture,499,Y
